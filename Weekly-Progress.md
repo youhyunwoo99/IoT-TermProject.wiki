@@ -39,7 +39,7 @@ Admin tool
 * App design
 * Implementation Wi-Fi Sensing
 * Send data to Server
-![Uploading KakaoTalk_Photo_2023-05-26-15-10-36.jpeg…]()
+![KakaoTalk_Photo_2023-05-26-15-10-36](https://github.com/youhyunwoo99/IoT-TermProject/assets/112641576/11d19893-ad7a-4344-ac2c-85eaeb73b2ae)
 
 
 User app
@@ -54,7 +54,8 @@ Server
 Admin tool
 * Improve App design
 * Improve Server Connection speed
-![Uploading KakaoTalk_Photo_2023-05-26-15-14-02.jpeg…]()
+![KakaoTalk_Photo_2023-05-26-15-14-02](https://github.com/youhyunwoo99/IoT-TermProject/assets/112641576/e02fee1f-f17c-4d10-ba5a-b8f59b36cbf3)
+
 
 User app
 * Not started yet
