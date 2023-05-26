@@ -39,8 +39,7 @@ Admin tool
 * App design
 * Implementation Wi-Fi Sensing
 * Send data to Server
-![KakaoTalk_Photo_2023-05-26-15-10-36](https://github.com/youhyunwoo99/IoT-TermProject/assets/112641576/11d19893-ad7a-4344-ac2c-85eaeb73b2ae) {: width="100" height="100"}
-<img src="https://github.com/youhyunwoo99/IoT-TermProject/assets/112641576/11d19893-ad7a-4344-ac2c-85eaeb73b2ae" height="100px" width="300px">
+<img src="https://github.com/youhyunwoo99/IoT-TermProject/assets/112641576/11d19893-ad7a-4344-ac2c-85eaeb73b2ae" width="300px">
 
 
 User app
