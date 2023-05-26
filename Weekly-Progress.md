@@ -54,7 +54,7 @@ Server
 Admin tool
 * Improve App design
 * Improve Server Connection speed
-![KakaoTalk_Photo_2023-05-26-15-14-02](https://github.com/youhyunwoo99/IoT-TermProject/assets/112641576/e02fee1f-f17c-4d10-ba5a-b8f59b36cbf3)
+<img src="https://github.com/youhyunwoo99/IoT-TermProject/assets/112641576/e02fee1f-f17c-4d10-ba5a-b8f59b36cbf3" width="300px">
 
 
 User app
