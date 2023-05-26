@@ -46,7 +46,8 @@ User app
 * Not started yet
 
 Server
-* 
+* Server configuration and open source discovery
+* Modifying and Applying Open Source
 
 ***
 # 12th Week
@@ -64,7 +65,7 @@ User app
 
 
 Server
-* 
+* Shortest Path Algorithm (Diextra Algorithm) Application
 
 ***
 # 13th Week
