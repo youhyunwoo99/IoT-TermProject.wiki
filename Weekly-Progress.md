@@ -33,40 +33,45 @@
 * Development Planning
 
 ***
-#11th Week
+# 11th Week
 ## Progress
-***
-### Admin tool
-* 
+Admin tool
+* App design
+* Implementation Wi-Fi Sensing
+* Send data to Server
+![Uploading KakaoTalk_Photo_2023-05-26-15-10-36.jpeg…]()
 
-### User app
+
+User app
 * Not started yet
 
-### Server
-* 
-
-***
-#12th Week
-## Progress
-### Admin tool
-* 
-
-### User app
-* Not started yet
-
-### Server
+Server
 * 
 
 ***
-#13th Week
+# 12th Week
 ## Progress
-### Admin tool
-* 
+Admin tool
+* Improve App design
+* Improve Server Connection speed
+![Uploading KakaoTalk_Photo_2023-05-26-15-14-02.jpeg…]()
 
-### User app
+User app
 * Not started yet
 
-### Server
+Server
+* 
+
+***
+# 13th Week
+## Progress
+Admin tool
+* 
+
+User app
+* Not started yet
+
+Server
 * 
 
 
