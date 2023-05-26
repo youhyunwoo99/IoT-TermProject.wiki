@@ -58,7 +58,10 @@ Admin tool
 
 
 User app
-* Not started yet
+* App design
+* Send RSSI data to Server
+* Get current location from Server
+
 
 Server
 * 
@@ -77,3 +80,4 @@ Server
 
 
   
+***
