@@ -65,20 +65,50 @@ User app
 
 
 Server
-* Shortest Path Algorithm (Diextra Algorithm) Application
+* Shortest Path Algorithm (Dijkstra Algorithm) Application
 
 ***
 # 13th Week
 ## Progress
 Admin tool
-* 
+* Same as 12th Week
+
 
 User app
-* Not started yet
+* Improve App design
+* Get current location + remain distances + directions from Server
+
+
+Server
+* Same as 12th Week
+
+***
+# 14th Week - Final Exam period
+## Progress
+Admin tool
+* Same as 13th Week
+
+
+User app
+* Same as 13th Week
+
+
+Server
+* Same as 13th Week
+
+***
+# 15th Week
+## Progress
+Admin tool
+* 
+
+
+User app
+* 
+
 
 Server
 * 
-
 
   
 ***
