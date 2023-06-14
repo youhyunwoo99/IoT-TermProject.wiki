@@ -100,15 +100,17 @@ Server
 # 15th Week
 ## Progress
 Admin tool
-* 
-
+* Design BSSI Information
+* App Icon
 
 User app
-* 
+* Improve App design
+* Update for Evaluation - new Options
+* Add Camera Screen for performance
 
 
 Server
-* 
+* Update node setting for Evaluation (Add, Remove)
 
   
 ***
