@@ -80,7 +80,7 @@ User app
 
 
 Server
-* Same as 12th Week
+* update server nodes
 
 ***
 # 14th Week - Final Exam period
@@ -94,7 +94,7 @@ User app
 
 
 Server
-* Same as 13th Week
+* update server nodes
 
 ***
 # 15th Week
